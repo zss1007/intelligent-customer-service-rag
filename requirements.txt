@@ -1,0 +1,5 @@
+streamlit>=1.40
+chromadb>=0.5
+pandas>=2.0
+numpy>=1.24
+websocket-client>=1.7
